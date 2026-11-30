@@ -339,6 +339,19 @@
   },
   {
     "datum": "26-02-2027",
+    "locatie": "Concertzaal",
+    "geopend": "19:30 uur",
+    "aanvang": "20:00 uur",
+    "eindtijd": "22:30 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "€ 15,-",
+    "url": "https://www.burgerweeshuis.nl/events/muamma",
+    "title": " Muamma",
+    "description": "Feb 26, 2027 – Muamma brengt Turkije en Nederland samen in een bruisende mix van traditionele Turkse volksmuziek, pop, jazz en hedendaagse klanken."
+  },
+  {
+    "datum": "26-02-2027",
     "locatie": "Walhalla",
     "geopend": "20:00 uur",
     "aanvang": "20:30 uur",
