@@ -150,9 +150,9 @@
     "eindtijd": "04:00 uur",
     "leeftijd": "18+",
     "type": "",
-    "prijs": "early bird € 12,99 / regular € 15,99",
+    "prijs": "€15,99",
     "url": "https://www.burgerweeshuis.nl/events/cupido-8",
-    "title": "Cupido ",
+    "title": "Cupido ft. Boca & Eliwatti // NieuwBloed // Manoos // Donna",
     "description": "Dec 19, 2026 – De dagen worden weer korter en de nachten langer, dus hoogste tijd voor een nieuwe editie van Cupido!"
   },
   {
@@ -297,6 +297,19 @@
     "url": "https://www.burgerweeshuis.nl/events/vive-la-fete",
     "title": "Vive la Fête",
     "description": "Feb 12, 2027 – Electro, new wave, Franse pop en een flinke dosis glamour! In 2027 duikt de Belgische band terug in de periode die hun sound én uitstraling definitief vormgaf, met een bijzondere tour rond Republique Populaire (2001) en Nuit Blanche (2003)."
+  },
+  {
+    "datum": "13-02-2027",
+    "locatie": "Concertzaal",
+    "geopend": "23:00 uur",
+    "aanvang": "23:00 uur",
+    "eindtijd": "04:00 uur",
+    "leeftijd": "18+",
+    "type": "",
+    "prijs": "early €11,00 / regular €15,00",
+    "url": "https://www.burgerweeshuis.nl/events/de-nachttuin-3",
+    "title": "De Nachttuin ft. Mike The Connector // Marijn Jansen / Sgt. Friendly",
+    "description": "Feb 13, 2027 – Deze (pré-)Valentijnsnacht verandert Burgerweeshuis in één grote tuin der liefde. Verwacht underground house, rollende bassen, rauwe 90’s grooves en vooral: geen moment stilstaan."
   },
   {
     "datum": "13-02-2027",
