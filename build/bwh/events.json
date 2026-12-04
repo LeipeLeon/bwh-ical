@@ -300,19 +300,6 @@
   },
   {
     "datum": "13-02-2027",
-    "locatie": "Concertzaal",
-    "geopend": "23:00 uur",
-    "aanvang": "23:00 uur",
-    "eindtijd": "04:00 uur",
-    "leeftijd": "18+",
-    "type": "",
-    "prijs": "early €11,00 / regular €15,00",
-    "url": "https://www.burgerweeshuis.nl/events/de-nachttuin-3",
-    "title": "De Nachttuin ft. Mike The Connector // Marijn Jansen / Sgt. Friendly",
-    "description": "Feb 13, 2027 – Deze (pré-)Valentijnsnacht verandert Burgerweeshuis in één grote tuin der liefde. Verwacht underground house, rollende bassen, rauwe 90’s grooves en vooral: geen moment stilstaan."
-  },
-  {
-    "datum": "13-02-2027",
     "locatie": "",
     "geopend": "19:00 uur",
     "aanvang": "19:30 uur",
@@ -323,6 +310,19 @@
     "url": "https://www.burgerweeshuis.nl/events/science-cafe-noir-festival-2027",
     "title": "Science Café Noir Festival 2027",
     "description": "Feb 13, 2027 – Tijdens de derde editie van Science Café Noir staan de donkere en onverwachte kanten van wetenschap en cultuur centraal. Van gevaren van de nacht in de Middeleeuwen, waaronder brand en misdaad, tot de geschiedenis van pornografie: onderwerpen waar je waarschijnlijk niet elke dag iets over hoort."
+  },
+  {
+    "datum": "13-02-2027",
+    "locatie": "Concertzaal",
+    "geopend": "23:00 uur",
+    "aanvang": "23:00 uur",
+    "eindtijd": "04:00 uur",
+    "leeftijd": "18+",
+    "type": "",
+    "prijs": "early €11,00 / regular €15,00",
+    "url": "https://www.burgerweeshuis.nl/events/de-nachttuin-3",
+    "title": "De Nachttuin ft. Mike The Connector // Marijn Jansen / Sgt. Friendly",
+    "description": "Feb 13, 2027 – Deze (pré-)Valentijnsnacht verandert Burgerweeshuis in één grote tuin der liefde. Verwacht underground house, rollende bassen, rauwe 90’s grooves en vooral: geen moment stilstaan."
   },
   {
     "datum": "19-02-2027",
@@ -505,19 +505,6 @@
     "url": "https://www.burgerweeshuis.nl/events/housequake-2",
     "title": "Housequake",
     "description": "Apr 02, 2027 – Het Nederlandse dj-duo Housequake, bestaande uit ROOG en Erick E, komen terug met een avond vol nostalgie!"
-  },
-  {
-    "datum": "03-04-2027",
-    "locatie": "Concertzaal",
-    "geopend": "19:30 uur",
-    "aanvang": "20:00 uur",
-    "eindtijd": "23:00 uur",
-    "leeftijd": "alle",
-    "type": "",
-    "prijs": "€15,95",
-    "url": "https://www.burgerweeshuis.nl/events/bongloard-arson-2",
-    "title": "Bongloard // Arson",
-    "description": "Apr 03, 2027 – Twee bands op één avond waarbij het condens van het plafond gaat druipen: Bongloard en Arson staan zaterdag 3 april in Burgerweeshuis."
   },
   {
     "datum": "03-04-2027",
