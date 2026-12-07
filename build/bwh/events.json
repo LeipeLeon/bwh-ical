@@ -43,7 +43,7 @@
     "locatie": "Concertzaal",
     "geopend": "16:00 uur",
     "aanvang": "16:30 uur",
-    "eindtijd": "20:00 uur",
+    "eindtijd": "19:00 uur",
     "leeftijd": "alle",
     "type": "",
     "prijs": "€ 18,50",
@@ -145,9 +145,9 @@
   {
     "datum": "27-12-2026",
     "locatie": "Concertzaal",
-    "geopend": "14:30 uur",
-    "aanvang": "15:00 uur",
-    "eindtijd": "20:00 uur",
+    "geopend": "15:30 uur",
+    "aanvang": "16:00 uur",
+    "eindtijd": "20:30 uur",
     "leeftijd": "alle",
     "type": "",
     "prijs": "€ 19,50",
@@ -596,6 +596,19 @@
     "url": "https://www.burgerweeshuis.nl/events/bezerkus-bingo-3",
     "title": "Bezerkus Bingo ",
     "description": "May 01, 2027 – BEZERKUS BINGO is de wildste Drag Disco Bingo die je moet meemaken!"
+  },
+  {
+    "datum": "14-05-2027",
+    "locatie": "Concertzaal",
+    "geopend": "19:30 uur",
+    "aanvang": "2:00 uur",
+    "eindtijd": "23:00 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "€ 23,50",
+    "url": "https://www.burgerweeshuis.nl/events/zuco-103",
+    "title": "Zuco 103",
+    "description": "May 14, 2027 – Na een memorabel jubileumjaar presenteerde Zuco 103 in 2026 hun nieuwe album 'Mais Além' en staan ze te popelen om de wereld opnieuw te veroveren."
   },
   {
     "datum": "18-06-2027",
