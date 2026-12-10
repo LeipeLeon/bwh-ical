@@ -430,6 +430,19 @@
   },
   {
     "datum": "20-03-2027",
+    "locatie": "Concertzaal",
+    "geopend": "18:30 uur",
+    "aanvang": "19:00 uur",
+    "eindtijd": "22:30 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "€ 20,50",
+    "url": "https://www.burgerweeshuis.nl/events/nurnberg-staatseinde-xtort",
+    "title": "Nürnberg // Staatseinde & XTORT",
+    "description": "Mar 20, 2027 – Van melancholische postpunk en meeslepende new wave tot kosmische synths, dreunende EBM en industriële beats: Nürnberg, Staatseinde en XTORT nemen je mee op een muzikale trip langs de donkere kanten van de underground."
+  },
+  {
+    "datum": "20-03-2027",
     "locatie": "Het Penninckshuis",
     "geopend": "20:00 uur",
     "aanvang": "20:30 uur",
