@@ -53,6 +53,19 @@
   },
   {
     "datum": "19-12-2026",
+    "locatie": "Concertzaal",
+    "geopend": "19:00 uur",
+    "aanvang": "19:30 uur",
+    "eindtijd": "21:30 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "gratis",
+    "url": "https://www.burgerweeshuis.nl/events/talent-night---jammen",
+    "title": "Talent Night - Jammen",
+    "description": "Dec 19, 2026 – Deze Talent Night is de afsluiting van het workshoptraject Deventer Talenthouse Jammen."
+  },
+  {
+    "datum": "19-12-2026",
     "locatie": "Het Penninckshuis",
     "geopend": "20:00 uur",
     "aanvang": "20:30 uur",
