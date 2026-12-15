@@ -117,6 +117,19 @@
     "description": "Dec 27, 2026 – Na het doorslaande succes van de 1e editie van Vier de Kerstbal 2025 kan Kerst dit jaar niet vroeg genoeg beginnen."
   },
   {
+    "datum": "13-01-2027",
+    "locatie": "Concertzaal",
+    "geopend": "19:30 uur",
+    "aanvang": "20:00 uur",
+    "eindtijd": "22:30 uur",
+    "leeftijd": "alle",
+    "type": "seated",
+    "prijs": "gratis",
+    "url": "https://www.burgerweeshuis.nl/events/science-cafe-grip-op-ijs",
+    "title": "Science Café: Grip op ijs",
+    "description": "Jan 13, 2027 – Onderzoeken, monitoren en verbeteren van ijskwaliteit voor de schaatssport"
+  },
+  {
     "datum": "15-01-2027",
     "locatie": "Concertzaal",
     "geopend": "20:00 uur",
@@ -624,6 +637,19 @@
     "description": "May 14, 2027 – Na een memorabel jubileumjaar presenteerde Zuco 103 in 2026 hun nieuwe album 'Mais Além' en staan ze te popelen om de wereld opnieuw te veroveren."
   },
   {
+    "datum": "22-05-2027",
+    "locatie": "Concertzaal",
+    "geopend": "19:30 uur",
+    "aanvang": "20:00 uur",
+    "eindtijd": "23:00 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "€ 29,-",
+    "url": "https://www.burgerweeshuis.nl/events/splendid-25-jaar",
+    "title": "Splendid (25 jaar!)",
+    "description": "May 22, 2027 – Splendid bestaat 25 jaar en dat vieren ze met nieuwe muziek en een knallende jubileumtour in 2027. De band is hofleverancier van duizelingwekkende combinaties van pop, reggae en hiphop die je steeds weer verrassen."
+  },
+  {
     "datum": "28-05-2027",
     "locatie": "Concertzaal",
     "geopend": "19:30 uur",
@@ -647,7 +673,20 @@
     "prijs": "€ 37,-",
     "url": "https://www.burgerweeshuis.nl/events/trockener-kecks",
     "title": "Tröckener Kecks",
-    "description": "Jun 18, 2027 – Wat niemand nog voor mogelijk hield, gaat in 2027 dan toch echt gebeuren.Vijfentwintig jaar nadat het doek viel, en de Tröckener Kecks met hun monumentale livealbum ‘Meer Niet!’ afscheid namen van hun publiek, gaan de Kecks volgend jaar weer optreden!"
+    "description": "Jun 18, 2027 – De sfeervolle binnentuin van het Burgerweeshuis vormt ook dit jaar in juni weer het decor voor een veelzijdige serie tuinconcerten waar de vonken vanaf gaan vliegen. De bijzondere setting zorgt keer op keer voor een speciale vibe."
+  },
+  {
+    "datum": "19-06-2027",
+    "locatie": "Burgertuin",
+    "geopend": "19:30 uur",
+    "aanvang": "20:30 uur",
+    "eindtijd": "23:00 uur",
+    "leeftijd": "alle",
+    "type": "",
+    "prijs": "€ 37,-",
+    "url": "https://www.burgerweeshuis.nl/events/sef",
+    "title": "SEF",
+    "description": "Jun 19, 2027 – De sfeervolle binnentuin van het Burgerweeshuis vormt ook dit jaar in juni weer het decor voor een veelzijdige serie tuinconcerten waar de vonken vanaf gaan vliegen. De bijzondere setting zorgt keer op keer voor een speciale vibe."
   },
   {
     "datum": "09-10-2027",
