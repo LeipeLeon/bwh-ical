@@ -1,44 +1,5 @@
 [
   {
-    "datum": "19-12-2026",
-    "locatie": "Concertzaal",
-    "geopend": "19:00 uur",
-    "aanvang": "19:30 uur",
-    "eindtijd": "21:30 uur",
-    "leeftijd": "alle",
-    "type": "",
-    "prijs": "gratis",
-    "url": "https://www.burgerweeshuis.nl/events/talent-night---jammen",
-    "title": "Talent Night - Jammen",
-    "description": "Dec 19, 2026 – Deze Talent Night is de afsluiting van het workshoptraject Deventer Talenthouse Jammen."
-  },
-  {
-    "datum": "19-12-2026",
-    "locatie": "Het Penninckshuis",
-    "geopend": "20:00 uur",
-    "aanvang": "20:30 uur",
-    "eindtijd": "23:00 uur",
-    "leeftijd": "alle",
-    "type": "seated",
-    "prijs": "€ 22,-",
-    "url": "https://www.burgerweeshuis.nl/events/luwten",
-    "title": "Luwten",
-    "description": "Dec 19, 2026 – Met een flink aantal nominaties op zak en veel lovende recensies, keert Luwten terug met nieuwe muziek en een nieuwe fase."
-  },
-  {
-    "datum": "19-12-2026",
-    "locatie": "Concertzaal",
-    "geopend": "23:00 uur",
-    "aanvang": "23:00 uur",
-    "eindtijd": "04:00 uur",
-    "leeftijd": "18+",
-    "type": "",
-    "prijs": "€15,99",
-    "url": "https://www.burgerweeshuis.nl/events/cupido-8",
-    "title": "Cupido ft. Boca & Eliwatti // NieuwBloed // Manoos // Donna",
-    "description": "Dec 19, 2026 – De dagen worden weer korter en de nachten langer, dus hoogste tijd voor een nieuwe editie van Cupido!"
-  },
-  {
     "datum": "20-12-2026",
     "locatie": "Burgercafé",
     "geopend": "14:00 uur",
