@@ -1,18 +1,5 @@
 [
   {
-    "datum": "20-12-2026",
-    "locatie": "Burgercafé",
-    "geopend": "14:00 uur",
-    "aanvang": "14:30 uur",
-    "eindtijd": "19:00 uur",
-    "leeftijd": "alle",
-    "type": "",
-    "prijs": "gratis",
-    "url": "https://www.burgerweeshuis.nl/events/current-radio-live-broadcast",
-    "title": "Current Radio Live Broadcast",
-    "description": "Dec 20, 2026 – Current Radio komt op 20 december naar het Burger Café voor een live uitzending!"
-  },
-  {
     "datum": "26-12-2026",
     "locatie": "Concertzaal",
     "geopend": "20:00 uur",
